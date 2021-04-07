@@ -3,7 +3,7 @@ Welcome to the frunzik wiki!
 I am going to document my experience here.
 
 
-```
+```c
 void myprint(double myin, int length)
 {
   printf("%f, %d\n",myin, length);
